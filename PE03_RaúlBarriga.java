@@ -163,6 +163,7 @@ public class PE03_RaúlBarriga {
 
                 default:
                     System.out.println("Opcio no valida Torna-ho a provar");
+                    p3.close();
                 }
             }
         }
